@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+dist
+.env
+.env.local
+.dev.vars
+.open-next
+.wrangler
+*.log
+.DS_Store
+next-env.d.ts
+data/*.db.bak-*
+data/*.db-wal
+data/*.db-shm
+tsconfig.tsbuildinfo
+tosca pi/
